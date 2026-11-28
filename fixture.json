@@ -1,0 +1,19 @@
+{
+  "writes": [
+    "payload0",
+    "payload1",
+    "pointer",
+    "marker"
+  ],
+  "edges": [
+    [
+      2,
+      3
+    ]
+  ],
+  "tornBudget": 1,
+  "generations": [
+    1,
+    2
+  ]
+}
