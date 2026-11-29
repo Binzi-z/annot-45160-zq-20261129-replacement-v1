@@ -1,0 +1,59 @@
+{
+  "tornBudget": 1,
+  "recoverers": [1, 2],
+  "blocks": [
+    {"block": 0, "sectors": 2}
+  ],
+  "writes": [
+    {
+      "id": 0,
+      "name": "payload0",
+      "kind": "write",
+      "block": 0,
+      "gen": 1,
+      "sectors": 2
+    },
+    {
+      "id": 1,
+      "name": "payload1",
+      "kind": "write",
+      "block": 0,
+      "gen": 2,
+      "sectors": 2
+    },
+    {
+      "id": 2,
+      "name": "pointer",
+      "kind": "commit",
+      "obj": "obj0",
+      "refs": [
+        {"block": 0, "gen": 2}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "marker",
+      "kind": "marker",
+      "marker": {
+        "obj": "obj0",
+        "gen": 2,
+        "block": 0,
+        "visibleTo": [1, 2]
+      }
+    },
+    {
+      "id": 4,
+      "name": "stale-marker",
+      "kind": "marker",
+      "marker": {
+        "obj": "obj0",
+        "gen": 1,
+        "block": 0,
+        "visibleTo": [1, 2]
+      }
+    }
+  ],
+  "edges": [
+    {"before": 2, "after": 3}
+  ]
+}
